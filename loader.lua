@@ -15512,17 +15512,6 @@ aa:SetLanguage(as.Language)
 function aa.CreateWindow(az,aA)
 local aB=a.load'ae'
 
-if not am:IsStudio()and writefile then
-if not isfolder"WindUI"then
-makefolder"WindUI"
-end
-if aA.Folder then
-makefolder(aA.Folder)
-else
-makefolder(aA.Title)
-end
-end
-
 aA.WindUI=aa
 aA.Window=aa.Window
 aA.Parent=aa.ScreenGui.Window
